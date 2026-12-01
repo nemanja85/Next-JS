@@ -6,7 +6,7 @@
   </a>
 </p>
 
->Testing out NEXT JS, Prisma, Typescript, Tailwind and Cypress
+>Testing out NEXT.JS, Prisma, TypeScript, Tailwind and Cypress
 
 ## 1. Clone the project
 
