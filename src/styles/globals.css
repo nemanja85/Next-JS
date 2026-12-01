@@ -1,6 +1,9 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss';
+
+@plugin 'tailwindcss-debug-screens';
+
+/* Class-based dark mode (was `darkMode: 'class'` in tailwind.config.js) */
+@custom-variant dark (&:where(.dark, .dark *));
 
 .form-Input {
   @apply text-[22px] leading-[30px] font-medium text-slate-800 dark:text-slate-200;
